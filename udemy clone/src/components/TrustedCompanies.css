@@ -1,0 +1,51 @@
+.trusted-companies {
+  background: #f7f9fa;
+  padding: 64px 0;
+}
+
+.trusted-companies-container {
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.trusted-companies-title {
+  font-size: 19px;
+  font-weight: 400;
+  color: #6a6f73;
+  text-align: center;
+  margin: 0 0 32px 0;
+}
+
+.companies-grid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+
+.company-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+}
+
+.company-logo img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .companies-grid {
+    gap: 24px;
+  }
+
+  .company-logo {
+    height: 32px;
+  }
+}

@@ -1,0 +1,53 @@
+.promo-banner {
+  background: linear-gradient(135deg, #b4e4ff 0%, #d4a5ff 100%);
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.banner-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.banner-text {
+  color: #1c1d1f;
+  font-size: 14px;
+}
+
+.banner-timer {
+  color: #1c1d1f;
+  font-size: 14px;
+}
+
+.banner-button {
+  background: #a435f0;
+  border: none;
+  color: #fff;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.banner-button:hover {
+  background: #8710d8;
+}
+
+@media (max-width: 768px) {
+  .promo-banner {
+    flex-direction: column;
+    padding: 16px;
+  }
+
+  .banner-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}

@@ -1,0 +1,164 @@
+.navbar {
+  background-color: #fff;
+  border-bottom: 1px solid #d1d7dc;
+  padding: 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 72px;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.navbar-logo img {
+  height: 34px;
+  width: auto;
+}
+
+.categories-btn {
+  background: none;
+  border: none;
+  font-size: 14px;
+  font-weight: 400;
+  color: #1c1d1f;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.categories-btn:hover {
+  background-color: #f7f9fa;
+  color: #5624d0;
+}
+
+.navbar-search {
+  flex: 1;
+  max-width: 550px;
+  margin: 0 16px;
+}
+
+.search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 16px;
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 16px 12px 48px;
+  border: 1px solid #1c1d1f;
+  border-radius: 50px;
+  font-size: 14px;
+  outline: none;
+  background-color: #f7f9fa;
+}
+
+.search-input:focus {
+  background-color: #fff;
+  border-color: #5624d0;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbar-link {
+  color: #1c1d1f;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 8px 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.navbar-link:hover {
+  color: #5624d0;
+}
+
+.cart-btn,
+.globe-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.cart-btn:hover,
+.globe-btn:hover {
+  background-color: #f7f9fa;
+}
+
+.login-btn {
+  background: none;
+  border: 1px solid #1c1d1f;
+  color: #1c1d1f;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.login-btn:hover {
+  background-color: #f7f9fa;
+}
+
+.signup-btn {
+  background: #1c1d1f;
+  border: 1px solid #1c1d1f;
+  color: #fff;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.signup-btn:hover {
+  background-color: #0f1011;
+}
+
+@media (max-width: 1024px) {
+  .navbar-link {
+    display: none;
+  }
+
+  .navbar-search {
+    max-width: 400px;
+  }
+}
